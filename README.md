@@ -1,6 +1,6 @@
 # MarketPulse API
 
-![CI Pipeline](https://github.com/alegal07/market-pulse-api/actions/workflows/ci.yml/badge.svg)
+![CI Pipeline](https://github.com/alejandro-agb/market-pulse-api/actions/workflows/ci.yml/badge.svg)
 
 Microservicio REST asíncrono para consultar tipos de cambio en tiempo real, con concurrencia paralela (`asyncio`), caché de baja latencia en Redis (*Cache-Aside* con TTL) y pipeline CI automatizado.
 
